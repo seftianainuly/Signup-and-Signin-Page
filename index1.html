@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link href="src/output.css" rel="stylesheet">
+</head>
+    <body class="bg-gray-50 font-sans antialiased">
+
+        <div class="flex min-h-screen w-full">
+            <div class="hidden md:block md:w-1/2 lg:w-5/12 relative">
+
+                <!-- Gambar -->
+                <img
+                    src="img/Edu.jpg"
+                    alt="Edu"
+                    class="absolute inset-0 w-full h-full object-cover">
+
+                <!-- Teks pojok kiri atas -->
+                <div class="absolute top-6 left-6 z-10">
+                    <h1 class="text-white text-3xl font-bold mb-2">Let's make your best version in your life</h1>
+                    <p class="text-white text-sm opacity-90">Dengan belajar disini semua akan menjadi lebih mudah</p>
+                </div>
+
+                <!-- Irreng -->
+                <div class="absolute inset-0 bg-black/10"></div>
+
+            </div>
+
+
+            <div
+            class="w-full md:w-1/2 lg:w-7/12 flex items-center justify-center p-8 bg-white"
+            >
+                <div class="w-full max-w-md space-y-8">
+                    <div class="text-center">
+                        <h1 class="text-3xl font-bold text-grey-900">
+                            Sign In
+                        </h1>
+                    </div>
+
+                    
+                    <form class="mt-8 space-y-6">
+                        <div class="space-y-5">
+                            <div class="relative">
+                                <label for="email" class="sr-only">Email</label>
+                                <input
+                                type="email"
+                                name="email"
+                                id="email"
+                                required
+                                class="appearance-none rounded-lg relative block w-full px-4 py-3 border border-gray-300 
+                                placeholder-gray-500 text-gray-900 focus-outline-none focus:ring-2 focus:ring-indigo-5 
+                                focus:border-indigo-500 sm:text-sm transition-all"
+                                placeholder="email"
+                                value="seftianaja@gmail.com"
+                                />
+                            </div>
+
+                            <div class="relative">
+                                <label for="password" class="sr-only">Password</label>
+                                <input
+                                type="password"
+                                name="password"
+                                id="password"
+                                required
+                                class="appearance-none rounded-lg relative block w-full px-4 py-3 border border-indigo-300 
+                                placeholder-gray-500 text-gray-900 ring-2 ring:indigo-500/20 focus-outline-none 
+                                focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm shadow-sm"
+                                placeholder="password"
+                                value="password123"
+
+                                
+                                />
+
+                                <img
+                                    id="togglePassword"
+                                    src="img/hidden.png"
+                                    alt="toggle password"
+                                    class="absolute right-4 top-1/2 -translate-y-1/2
+                                    w-5 h-5 cursor-pointer opacity-70 hover:opacity-100"
+                                >
+                                
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <label
+                                for="remember-me"
+                                class="flex items-center cursor-pointer relative"
+                                >
+                                    <input
+                                    type="checkbox"
+                                    id="remember-me"
+                                    class="sr-only peer"
+                                    checked
+                                    />
+                                    <div
+                                    class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 
+                                    peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full 
+                                    peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] 
+                                    after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full 
+                                    after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600">
+                                    </div>
+                                    <span class="ml-3 text-sm text-gray-500">Remember sign in detail</span>
+                                </label>
+                            </div>
+
+                            <div class="text-sm">
+                                <a href="#"
+                                class="font-semibold text-indigo-600 hover:text-indigo-500">
+                            Forgot Password</a>
+                            </div>
+                        </div>
+
+                        <button
+                        type="sumbit"
+                        class="w-full flex justify-center py-3 px-4 border border-transparent text-sm font-semibold
+                        rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 shadow-md hover:shadow-lg 
+                        transition-all focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2" onclick="alert('AKUN ANDA TELAH DIBAJAK💀')">
+                        Sign In
+                        </button>
+
+                        <div class="relative my-6">
+                            <div class="absolute inset-0 flex items-center">
+                                <div class="w-full border-t border-gray-300"></div>
+                            </div>
+                            <div class="relative flex justify-center text-sm">
+                                <span class="px-2 bg-white text-grey-500">or</span>
+                            </div>
+                        </div>
+
+                        <button
+                        type="button"
+                        class="w-full flex items-center justify-center px-4 py-3 border border-gray-200 rounded-lg 
+                        shadow-sm bg-gray-50 text-sm font-medium text-gray-700 hover:bg-gray-100 transition-colors"
+                        >
+                        <img 
+                        src="img/google.png" 
+                        alt="Google"
+                        class="h-5 w-5 mr-2 object-contain">
+                        Google
+                        </button>
+                        <button
+                        type="button"
+                        class="w-full flex items-center justify-center px-4 py-3 border border-gray-200 rounded-lg 
+                        shadow-sm bg-gray-50 text-sm font-medium text-gray-700 hover:bg-gray-100 transition-colors"
+                        >
+                        <img 
+                        src="img/facebook.png" 
+                        alt="Facebook"
+                        class="h-5 w-5 mr-2 object-contain">
+                        Facebook
+                        </button>
+                    </form>
+
+                    <p class="text-center text-sm text-gray-500">
+                        Dont have account?
+                        <a href="index.html" class="font-semibold text-indigo-600 hover:text-indigo-500">
+                        Sign up
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
